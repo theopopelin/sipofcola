@@ -3,7 +3,7 @@ DAILY_LIMIT = 8
 
 def sip_embed(stats: dict):
     return {
-        "title": "<:cola:1577000628159258856> Sip of Cola",
+        "title": "<:cola:1577000628159258856> Sip",
         "color": 0xF40009,
         "fields": [
             {
@@ -23,9 +23,6 @@ def sip_embed(stats: dict):
 def limit_embed(stats: dict):
     return {
         "title": "🥤 Empty",
-        "description": (
-            "You've already taken 8 sips today.\n"
-        ),
         "color": 0xF40009,
         "fields": [
             {
