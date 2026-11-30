@@ -30,23 +30,25 @@ access_token = response.json()["access_token"]
 
 # Register /cola
 command = {
-    "name": "cola",
+    "name": "sipofcola",
     "description": "One Sip of cola",
     "type": 1,
     "integration_types": [1],
     "contexts": [0, 1, 2]
 }
 
-response = requests.post(
+
+# Replace all global application commands
+response = requests.put(
     f"https://discord.com/api/v10/applications/{APPLICATION_ID}/commands",
     headers={
         "Authorization": f"Bearer {access_token}"
     },
-    json=command,
+    json=[command],
     timeout=15
 )
 
 response.raise_for_status()
 
-print("Command /cola registered")
+print("Command /sipofcola registered")
 print(response.json())
