@@ -49,9 +49,11 @@ async def interactions(request: Request):
     except json.JSONDecodeError:
         return Response(status_code=400)
 
+    # Discord endpoint verification
     if interaction["type"] == 1:
         return {"type": 1}
 
+    # Slash command
     if interaction["type"] != 2:
         return {"type": 1}
 

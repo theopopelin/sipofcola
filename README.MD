@@ -1,0 +1,1 @@
+2 cuts 30 ranked
